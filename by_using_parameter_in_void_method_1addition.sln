@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "by_using_parameter_in_void_method_1addition", "by_using_parameter_in_void_method_1addition\by_using_parameter_in_void_method_1addition.csproj", "{2AD20E28-D347-4C13-BCF9-61128128C954}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2AD20E28-D347-4C13-BCF9-61128128C954}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AD20E28-D347-4C13-BCF9-61128128C954}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AD20E28-D347-4C13-BCF9-61128128C954}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AD20E28-D347-4C13-BCF9-61128128C954}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF9A2529-8A61-4B3B-B007-9936D79DEFF4}
+	EndGlobalSection
+EndGlobal
