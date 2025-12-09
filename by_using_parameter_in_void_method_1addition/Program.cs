@@ -27,7 +27,7 @@ namespace by_using_parameter_in_void_method_1addition
         public void div(int a, int b)
         {
             int c = a / b;
-            Console.WriteLine("The div  is"+c);
+            Console.WriteLine("The div of a  and bis"+c);
         }
     }
     internal class Program
